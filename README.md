@@ -1,4 +1,4 @@
-# Keyboard layout editor for Windows
+# Key Layout Studio for Windows
 
 Combine physical keyboards and character layouts, practice Japanese input, and try layouts in one Windows app at a time.
 
@@ -6,15 +6,19 @@ Combine physical keyboards and character layouts, practice Japanese input, and t
 
 ```sh
 mise trust
-mise install dotnet just gitleaks
+mise install dotnet just gitleaks yq
 mise x -- just build
 ```
 
 ## Usage
 
-```sh
+```powershell
 mise x -- just run
 ```
+
+## Documentation
+
+[Read the documentation](docs/README.md).
 
 ## License
 

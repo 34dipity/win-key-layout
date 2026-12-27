@@ -1,0 +1,41 @@
+---
+name: Request a keyboard or layout
+description: Suggest a physical keyboard or a set of character assignments.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Anyone can read a public issue.
+        Use fictional text.
+        Omit local paths, settings files, and input logs.
+        [Report security issues privately][1].
+
+        [1]: https://github.com/34dipity/win-key-layout/security/advisories/new
+  - type: input
+    id: layout
+    attributes:
+      label: Keyboard or layout name
+      description: Include the variant, language, or key count if relevant.
+      placeholder: A split keyboard with 36 keys
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Reference or original design
+      description: |
+        Link to a published diagram or specification if available.
+        For an original design, describe the arrangement in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example position or output
+      description: |
+        Describe one key position or a short sequence and its output.
+        Include the layer or chord timing if relevant.
+      placeholder: The left thumb key sends Space on the base layer.
+    validations:
+      required: true

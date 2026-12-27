@@ -1,0 +1,18 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/KeyLayout.Core/KeyLayout.Core.csproj" />
+    <Project Path="src/KeyLayout.Windows/KeyLayout.Windows.csproj" />
+    <Project Path="src/KeyLayoutStudio/KeyLayoutStudio.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/KeyLayout.Dispatch.Tests/KeyLayout.Dispatch.Tests.csproj" />
+    <Project Path="tests/KeyLayout.Tests/KeyLayout.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/KeyLayout.Mutations/KeyLayout.Mutations.csproj" />
+    <Project Path="tools/KeyLayout.Probe/KeyLayout.Probe.csproj" />
+  </Folder>
+</Solution>

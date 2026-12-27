@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "KeyLayoutStudio (Package)": {
+      "commandName": "MsixPackage"
+    }
+  }
+}

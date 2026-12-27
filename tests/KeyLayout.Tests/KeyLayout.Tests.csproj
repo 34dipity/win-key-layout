@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <IsTestProject>true</IsTestProject>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+    <PackageReference Include="MSTest.TestAdapter" Version="4.5.3" />
+    <PackageReference Include="MSTest.TestFramework" Version="4.5.3" />
+    <ProjectReference Include="../../src/KeyLayout.Core/KeyLayout.Core.csproj" />
+    <ProjectReference Include="../../src/KeyLayout.Windows/KeyLayout.Windows.csproj" />
+    <None Include="../../src/KeyLayoutStudio/*.xaml" Link="Views/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Include="../../src/KeyLayoutStudio/KeyNavigation.cs" Link="KeyNavigation.cs" />
+    <Compile Remove="InteractiveDesktopTests.cs" Condition="'$(EnableDesktopTests)' != 'true'" />
+    <Compile Include="../../tools/KeyLayout.Mutations/MutationPlan.cs" Link="MutationPlan.cs" />
+    <Compile Include="../../tools/KeyLayout.Mutations/MutationReport.cs" Link="MutationReport.cs" />
+    <Compile Include="../../tools/KeyLayout.Probe/CompositionCheck.cs" Link="CompositionCheck.cs" />
+    <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
+    <Using Include="KeyLayout.Core" />
+  </ItemGroup>
+</Project>

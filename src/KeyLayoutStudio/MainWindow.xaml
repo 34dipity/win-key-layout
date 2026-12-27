@@ -1,0 +1,21 @@
+<Window
+    x:Class="KeyLayoutStudio.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:KeyLayoutStudio"
+    Title="Key Layout Studio">
+    <Grid x:Name="Root" Background="{ThemeResource Paper}" RequestedTheme="Default" RowDefinitions="Auto,*">
+        <TitleBar x:Name="AppTitleBar" Title="Key Layout Studio">
+            <TitleBar.IconSource>
+                <ImageIconSource ImageSource="ms-appx:///Assets/Square44x44Logo.png" />
+            </TitleBar.IconSource>
+            <TitleBar.RightHeader>
+                <StackPanel Orientation="Horizontal" Spacing="12" Margin="0,0,12,0">
+                    <TextBlock TextWrapping="Wrap" x:Name="AppState" AutomationProperties.AutomationId="AppState" Text="停止中" VerticalAlignment="Center" AutomationProperties.LiveSetting="Polite" />
+                    <Button x:Name="Stop" AutomationProperties.AutomationId="Stop" AutomationProperties.Name="停止" Click="Stop_Click" Style="{StaticResource Solid}" Visibility="Collapsed" MinHeight="30" Padding="12,3"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE71A;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="停止" VerticalAlignment="Center" /></StackPanel></Button>
+                </StackPanel>
+            </TitleBar.RightHeader>
+        </TitleBar>
+        <local:MainPage x:Name="Studio" Grid.Row="1" />
+    </Grid>
+</Window>

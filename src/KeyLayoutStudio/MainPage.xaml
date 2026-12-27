@@ -1,0 +1,441 @@
+<Page
+    x:Class="KeyLayoutStudio.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Background="{ThemeResource Paper}"
+    Foreground="{ThemeResource Ink}">
+    <Page.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.ThemeDictionaries>
+                <ResourceDictionary x:Key="Light">
+                    <SolidColorBrush x:Key="SelectorBarItemPillFill" Color="#000000" />
+                    <SolidColorBrush x:Key="TextControlBorderBrushFocused" Color="#000000" />
+                    <SolidColorBrush x:Key="TextControlBorderBrush" Color="#000000" />
+                    <SolidColorBrush x:Key="ComboBoxBorderBrush" Color="#000000" />
+                    <SolidColorBrush x:Key="TextControlPlaceholderForeground" Color="#000000" />
+                    <SolidColorBrush x:Key="ComboBoxPlaceholderForeground" Color="#000000" />
+                    <SolidColorBrush x:Key="ButtonForegroundDisabled" Color="#000000" />
+                    <SolidColorBrush x:Key="ButtonBorderBrushDisabled" Color="#000000" />
+                    <SolidColorBrush x:Key="TextControlBackground" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="TextControlBackgroundFocused" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ComboBoxBackground" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ButtonBackgroundDisabled" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonBackground" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonForeground" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonBorderBrush" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonBackgroundChecked" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonForegroundChecked" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonBorderBrushChecked" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonBackgroundPointerOver" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonForegroundPointerOver" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonBorderBrushPointerOver" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonBackgroundCheckedPointerOver" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonForegroundCheckedPointerOver" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonBorderBrushCheckedPointerOver" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonBackgroundPressed" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonForegroundPressed" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonBorderBrushPressed" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonBackgroundCheckedPressed" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonForegroundCheckedPressed" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonBorderBrushCheckedPressed" Color="#000000" />
+                    <SolidColorBrush x:Key="ListViewItemSelectionIndicatorBrush" Color="#000000" />
+                    <SolidColorBrush x:Key="ListViewItemBackgroundSelected" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ListViewItemForegroundSelected" Color="#000000" />
+                    <SolidColorBrush x:Key="ListViewItemSelectionIndicatorPointerOverBrush" Color="#000000" />
+                    <SolidColorBrush x:Key="ListViewItemBackgroundSelectedPointerOver" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ListViewItemForegroundSelectedPointerOver" Color="#000000" />
+                    <SolidColorBrush x:Key="ListViewItemSelectionIndicatorPressedBrush" Color="#000000" />
+                    <SolidColorBrush x:Key="ListViewItemBackgroundSelectedPressed" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ListViewItemForegroundSelectedPressed" Color="#000000" />
+                    <SolidColorBrush x:Key="InfoBarBorderBrush" Color="#000000" />
+                    <SolidColorBrush x:Key="InfoBarErrorSeverityBackgroundBrush" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="InfoBarErrorSeverityIconBackground" Color="#000000" />
+                    <SolidColorBrush x:Key="InfoBarErrorSeverityIconForeground" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="InfoBarInformationalSeverityBackgroundBrush" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="InfoBarInformationalSeverityIconBackground" Color="#000000" />
+                    <SolidColorBrush x:Key="InfoBarInformationalSeverityIconForeground" Color="#FFFFFF" />
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="Dark">
+                    <SolidColorBrush x:Key="SelectorBarItemPillFill" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="TextControlBorderBrushFocused" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="TextControlBorderBrush" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ComboBoxBorderBrush" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="TextControlPlaceholderForeground" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ComboBoxPlaceholderForeground" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ButtonForegroundDisabled" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ButtonBorderBrushDisabled" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="TextControlBackground" Color="#000000" />
+                    <SolidColorBrush x:Key="TextControlBackgroundFocused" Color="#000000" />
+                    <SolidColorBrush x:Key="ComboBoxBackground" Color="#000000" />
+                    <SolidColorBrush x:Key="ButtonBackgroundDisabled" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonBackground" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonForeground" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonBorderBrush" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonBackgroundChecked" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonForegroundChecked" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonBorderBrushChecked" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonBackgroundPointerOver" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonForegroundPointerOver" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonBorderBrushPointerOver" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonBackgroundCheckedPointerOver" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonForegroundCheckedPointerOver" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonBorderBrushCheckedPointerOver" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonBackgroundPressed" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonForegroundPressed" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonBorderBrushPressed" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonBackgroundCheckedPressed" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ToggleButtonForegroundCheckedPressed" Color="#000000" />
+                    <SolidColorBrush x:Key="ToggleButtonBorderBrushCheckedPressed" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ListViewItemSelectionIndicatorBrush" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ListViewItemBackgroundSelected" Color="#000000" />
+                    <SolidColorBrush x:Key="ListViewItemForegroundSelected" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ListViewItemSelectionIndicatorPointerOverBrush" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ListViewItemBackgroundSelectedPointerOver" Color="#000000" />
+                    <SolidColorBrush x:Key="ListViewItemForegroundSelectedPointerOver" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ListViewItemSelectionIndicatorPressedBrush" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="ListViewItemBackgroundSelectedPressed" Color="#000000" />
+                    <SolidColorBrush x:Key="ListViewItemForegroundSelectedPressed" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="InfoBarBorderBrush" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="InfoBarErrorSeverityBackgroundBrush" Color="#000000" />
+                    <SolidColorBrush x:Key="InfoBarErrorSeverityIconBackground" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="InfoBarErrorSeverityIconForeground" Color="#000000" />
+                    <SolidColorBrush x:Key="InfoBarInformationalSeverityBackgroundBrush" Color="#000000" />
+                    <SolidColorBrush x:Key="InfoBarInformationalSeverityIconBackground" Color="#FFFFFF" />
+                    <SolidColorBrush x:Key="InfoBarInformationalSeverityIconForeground" Color="#000000" />
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="HighContrast" />
+            </ResourceDictionary.ThemeDictionaries>
+        </ResourceDictionary>
+    </Page.Resources>
+    <Grid RowDefinitions="Auto,Auto,*" MaxWidth="1500" SizeChanged="PageSizeChanged">
+        <Grid x:Name="Top" ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto" Padding="24,8,24,12" RowSpacing="0">
+            <ScrollViewer HorizontalScrollMode="Auto" VerticalScrollMode="Disabled" HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Disabled">
+                <SelectorBar x:Name="Modes" AutomationProperties.AutomationId="Modes" AutomationProperties.Name="操作" SelectionChanged="ModeChanged">
+                    <SelectorBarItem x:Name="PracticeMode" AutomationProperties.AutomationId="PracticeMode" AutomationProperties.Name="試し打ち" Text="試し打ち" Icon="Keyboard" IsSelected="True" />
+                    <SelectorBarItem x:Name="EditMode" AutomationProperties.AutomationId="EditMode" AutomationProperties.Name="配列を編集" Text="配列を編集" Icon="Edit" />
+                    <SelectorBarItem x:Name="TrialMode" AutomationProperties.AutomationId="TrialMode" AutomationProperties.Name="アプリに適用" Text="アプリに適用" Icon="Play" />
+                </SelectorBar>
+            </ScrollViewer>
+            <StackPanel x:Name="FileTools" Grid.Column="1" Orientation="Horizontal" Spacing="8">
+                <Button x:Name="LoadLayout" AutomationProperties.AutomationId="LoadLayout" AutomationProperties.Name="読み込む" Click="LoadLayout_Click"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE8E5;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="読み込む" VerticalAlignment="Center" /></StackPanel></Button>
+                <Button x:Name="ExportLayout" AutomationProperties.AutomationId="ExportLayout" AutomationProperties.Name="書き出す" Click="ExportLayout_Click"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE898;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="書き出す" VerticalAlignment="Center" /></StackPanel></Button>
+                <Button x:Name="Theme" AutomationProperties.AutomationId="Theme" AutomationProperties.Name="明るい表示と暗い表示を切り替える" Click="Theme_Click" ToolTipService.ToolTip="明るい表示と暗い表示を切り替える" Width="40" Padding="0"><FontIcon Glyph="&#xE793;" FontSize="17" AutomationProperties.AccessibilityView="Raw" /></Button>
+            </StackPanel>
+        </Grid>
+        <InfoBar x:Name="Notice" AutomationProperties.AutomationId="Notice" Grid.Row="1" Margin="24,0,24,8" IsOpen="False" IsClosable="True" />
+        <ScrollViewer x:Name="Body" Grid.Row="2" VerticalScrollBarVisibility="Auto" HorizontalScrollMode="Disabled">
+            <StackPanel x:Name="Workspace" Spacing="22" Padding="30,12,30,32">
+                <Grid x:Name="Selectors" ColumnDefinitions="1.22*,*,1.2*" RowDefinitions="Auto,Auto,Auto" ColumnSpacing="20" RowSpacing="0">
+                    <StackPanel x:Name="LayoutField" Spacing="6">
+                        <StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE8A9;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="キー配列" VerticalAlignment="Center" /></StackPanel>
+                        <Button x:Name="Layouts" AutomationProperties.AutomationId="Layouts" AutomationProperties.Name="キー配列を選ぶ" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" MinHeight="40" Click="OpenCatalog_Click">
+                            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="10">
+                                <FontIcon Glyph="&#xE8A9;" FontSize="16" AutomationProperties.AccessibilityView="Raw" />
+                                <TextBlock x:Name="LayoutsTitle" Grid.Column="1" TextWrapping="Wrap" FontWeight="SemiBold" VerticalAlignment="Center" />
+                                <FontIcon Grid.Column="2" Glyph="&#xE70D;" FontSize="12" AutomationProperties.AccessibilityView="Raw" />
+                            </Grid>
+                        </Button>
+                    </StackPanel>
+                    <StackPanel x:Name="BoardField" Grid.Column="1" Spacing="6">
+                        <StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE765;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="物理配列" VerticalAlignment="Center" /></StackPanel>
+                        <Button x:Name="Boards" AutomationProperties.AutomationId="Boards" AutomationProperties.Name="物理配列を選ぶ" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" MinHeight="40" Click="OpenCatalog_Click">
+                            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="10">
+                                <FontIcon Glyph="&#xE765;" FontSize="16" AutomationProperties.AccessibilityView="Raw" />
+                                <TextBlock x:Name="BoardsTitle" Grid.Column="1" TextWrapping="Wrap" FontWeight="SemiBold" VerticalAlignment="Center" />
+                                <FontIcon Grid.Column="2" Glyph="&#xE70D;" FontSize="12" AutomationProperties.AccessibilityView="Raw" />
+                            </Grid>
+                        </Button>
+                    </StackPanel>
+                    <StackPanel x:Name="LookupField" Grid.Column="2" Spacing="6">
+                        <StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE721;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="文字から探す" VerticalAlignment="Center" /></StackPanel>
+                        <TextBox x:Name="Lookup" AutomationProperties.AutomationId="Lookup" AutomationProperties.Name="文字から探す" HorizontalAlignment="Stretch" PlaceholderText="例　ほ、ふぁ、い" TextChanged="LookupChanged" MinHeight="40" MaxLength="12" />
+                    </StackPanel>
+                </Grid>
+                <Grid x:Name="Work" ColumnDefinitions="*,350" RowDefinitions="Auto,Auto" ColumnSpacing="30" RowSpacing="0">
+                    <StackPanel x:Name="MainColumn" Spacing="20">
+                        <StackPanel x:Name="PracticeArea" Spacing="9">
+                            <Button x:Name="PracticePad" AutomationProperties.AutomationId="PracticePad" AutomationProperties.Name="試し打ち欄" Style="{StaticResource Solid}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="22,16" CornerRadius="10"
+                                PreviewKeyDown="PracticeDown" PreviewKeyUp="PracticeUp" GotFocus="PracticeFocused" LostFocus="PracticeBlurred" Click="PracticePad_Click"
+                                AutomationProperties.HelpText="文字キーで試し打ちを開始します。Tabで終了します。">
+                                <Grid RowDefinitions="Auto,Auto,Auto" RowSpacing="8">
+                                    <Grid ColumnDefinitions="*,Auto">
+                                        <StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE765;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="試し打ち" VerticalAlignment="Center" /></StackPanel>
+                                        <TextBlock TextWrapping="Wrap" x:Name="CaptureState" AutomationProperties.AutomationId="CaptureState" Text="クリックして開始" Grid.Column="1" FontSize="13" />
+                                    </Grid>
+                                    <TextBlock TextWrapping="Wrap" x:Name="PracticeText" AutomationProperties.AutomationId="PracticeText" Text="K + A　→　ほ" Grid.Row="1" FontSize="36" FontWeight="SemiBold" MinHeight="50" AutomationProperties.LiveSetting="Polite" />
+                                    <TextBlock TextWrapping="Wrap" x:Name="Tip" AutomationProperties.AutomationId="Tip" Grid.Row="2" FontWeight="Normal" />
+                                </Grid>
+                            </Button>
+                            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="10">
+                                <Button x:Name="PlayExample" AutomationProperties.AutomationId="PlayExample" AutomationProperties.Name="入力例を再生" Click="PlayExample_Click"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE768;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="入力例を再生" VerticalAlignment="Center" /></StackPanel></Button>
+                                <TextBlock TextWrapping="Wrap" x:Name="LiveReason" AutomationProperties.AutomationId="LiveReason" Grid.Column="1" VerticalAlignment="Center" />
+                                <Button x:Name="ClearText" AutomationProperties.AutomationId="ClearText" AutomationProperties.Name="消去" Click="ClearText_Click" Grid.Column="2"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE894;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="消去" VerticalAlignment="Center" /></StackPanel></Button>
+                            </Grid>
+                        </StackPanel>
+                        <StackPanel x:Name="KeySection" Spacing="10">
+                            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="12">
+                                <ComboBox x:Name="LayerChoice" AutomationProperties.AutomationId="LayerChoice" AutomationProperties.Name="配列図の入力方法" Grid.Column="2" HorizontalAlignment="Right" MinWidth="120" MaxWidth="190" SelectionChanged="LayerChanged" />
+                                <TextBlock TextWrapping="Wrap" VerticalAlignment="Center" Text="配列図" Style="{StaticResource Heading}" AutomationProperties.HeadingLevel="Level2" />
+                                <TextBlock TextWrapping="Wrap" x:Name="LookupResult" AutomationProperties.AutomationId="LookupResult" Grid.Column="1" HorizontalAlignment="Right" VerticalAlignment="Center" FontWeight="SemiBold" AutomationProperties.LiveSetting="Polite" />
+                            </Grid>
+                            <ScrollViewer x:Name="KeyScroll" SizeChanged="KeyScrollChanged" HorizontalScrollMode="Auto" HorizontalScrollBarVisibility="Auto" VerticalScrollMode="Disabled" VerticalScrollBarVisibility="Disabled">
+                                <Canvas x:Name="KeyRows" AutomationProperties.AutomationId="KeyDiagram" AutomationProperties.Name="配列図" HorizontalAlignment="Center" />
+                            </ScrollViewer>
+                            <TextBlock TextWrapping="Wrap" x:Name="BoardNote" AutomationProperties.AutomationId="BoardNote" FontSize="13" />
+                        </StackPanel>
+                        <StackPanel x:Name="Details" Spacing="10" Visibility="Collapsed">
+                            <TextBlock TextWrapping="Wrap" x:Name="DetailsTitle" AutomationProperties.AutomationId="DetailsTitle" FontSize="18" FontWeight="SemiBold" />
+                            <ComboBox x:Name="Assignments" AutomationProperties.AutomationId="Assignments" AutomationProperties.Name="キーの割り当て一覧" HorizontalAlignment="Stretch" SelectionChanged="AssignmentChosen" PlaceholderText="割り当てを選択" />
+                        </StackPanel>
+                    </StackPanel>
+                    <StackPanel x:Name="Sidebar" Grid.Column="1" Spacing="16">
+                        <StackPanel x:Name="Timing" Spacing="16">
+                            <TextBlock TextWrapping="Wrap" x:Name="TimelineTitle" AutomationProperties.AutomationId="TimelineTitle" Text="打鍵の見本" Style="{StaticResource Heading}" AutomationProperties.HeadingLevel="Level2" />
+                            <Grid RowDefinitions="Auto,Auto" ColumnDefinitions="Auto,*,Auto" RowSpacing="10" ColumnSpacing="12" x:Name="Chart">
+                                <TextBlock TextWrapping="Wrap" x:Name="FirstKey" AutomationProperties.AutomationId="FirstKey" Grid.Row="0" FontWeight="SemiBold" VerticalAlignment="Center" />
+                                <Grid Grid.Row="0" Grid.Column="1" x:Name="FirstTrack" Height="21" ColumnDefinitions="*,*,*">
+                                    <Border Grid.Column="1" Background="{ThemeResource Ink}" CornerRadius="3" />
+                                </Grid>
+                                <TextBlock TextWrapping="Wrap" x:Name="FirstTime" AutomationProperties.AutomationId="FirstTime" Grid.Row="0" Grid.Column="2" VerticalAlignment="Center" FontSize="13" />
+                                <TextBlock TextWrapping="Wrap" x:Name="SecondKey" AutomationProperties.AutomationId="SecondKey" Grid.Row="1" FontWeight="SemiBold" VerticalAlignment="Center" />
+                                <Grid Grid.Row="1" Grid.Column="1" x:Name="SecondTrack" Height="21" ColumnDefinitions="*,*,*">
+                                    <Border Grid.Column="1" Background="{ThemeResource Ink}" CornerRadius="3" />
+                                </Grid>
+                                <TextBlock TextWrapping="Wrap" x:Name="SecondTime" AutomationProperties.AutomationId="SecondTime" Grid.Row="1" Grid.Column="2" VerticalAlignment="Center" FontSize="13" />
+                            </Grid>
+                            <TextBlock TextWrapping="Wrap" x:Name="Overlap" AutomationProperties.AutomationId="Overlap" />
+                            <Border BorderThickness="0,1,0,1" BorderBrush="{ThemeResource Ink}" Padding="0,14">
+                                <Grid ColumnDefinitions="*,Auto,*" RowDefinitions="Auto,Auto" RowSpacing="2" ColumnSpacing="12">
+                                    <TextBlock TextWrapping="Wrap" x:Name="BeforeMs" AutomationProperties.AutomationId="BeforeMs" HorizontalAlignment="Center" />
+                                    <TextBlock TextWrapping="Wrap" x:Name="PreviewBefore" AutomationProperties.AutomationId="PreviewBefore" Grid.Row="1" FontSize="28" FontWeight="SemiBold" HorizontalAlignment="Center" />
+                                    <FontIcon Glyph="&#xE72A;" Grid.RowSpan="2" Grid.Column="1" AutomationProperties.AccessibilityView="Raw" />
+                                    <TextBlock TextWrapping="Wrap" x:Name="AfterMs" AutomationProperties.AutomationId="AfterMs" Grid.Column="2" HorizontalAlignment="Center" />
+                                    <TextBlock TextWrapping="Wrap" x:Name="PreviewAfter" AutomationProperties.AutomationId="PreviewAfter" Grid.Column="2" Grid.Row="1" FontSize="28" FontWeight="SemiBold" HorizontalAlignment="Center" AutomationProperties.LiveSetting="Polite" />
+                                </Grid>
+                            </Border>
+                            <TextBlock TextWrapping="Wrap" x:Name="Explanation" AutomationProperties.AutomationId="Explanation" LineHeight="23" />
+                            <StackPanel Spacing="7">
+                                <StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE916;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="同時打鍵の判定時間（ミリ秒）" VerticalAlignment="Center" /></StackPanel>
+                                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                                    <NumberBox x:Name="Threshold" AutomationProperties.AutomationId="Threshold" AutomationProperties.Name="同時打鍵の判定時間（ミリ秒）" HorizontalAlignment="Stretch" Minimum="1" Maximum="500" SmallChange="5" LargeChange="20" SpinButtonPlacementMode="Inline" ValidationMode="Disabled" ValueChanged="ThresholdChanged" />
+                                    <Button x:Name="ApplyWindow" AutomationProperties.AutomationId="ApplyWindow" AutomationProperties.Name="反映" Click="ApplyWindow_Click" Grid.Column="1" Style="{StaticResource Solid}"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE73E;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="反映" VerticalAlignment="Center" /></StackPanel></Button>
+                                </Grid>
+                                <TextBlock TextWrapping="Wrap" x:Name="TimeError" AutomationProperties.AutomationId="TimeError" Visibility="Collapsed" AutomationProperties.LiveSetting="Polite" />
+                            </StackPanel>
+                            <TextBlock TextWrapping="Wrap" x:Name="TimingHint" AutomationProperties.AutomationId="TimingHint" Text="時間を延ばすと、速い単打も同時打鍵になりやすくなります。" FontSize="13" />
+                        </StackPanel>
+                        <StackPanel x:Name="DirectHint" Visibility="Collapsed" Spacing="12">
+                            <TextBlock TextWrapping="Wrap" x:Name="DirectHeading" Text="文字の入力" Style="{StaticResource Heading}" AutomationProperties.HeadingLevel="Level2" />
+                            <TextBlock TextWrapping="Wrap" x:Name="DirectExplanation" Text="文字キーは待ち時間なしで入力できます。" />
+                            <TextBlock TextWrapping="Wrap" Text="Ctrl、Alt、Windowsキーを使ったショートカットの位置は変わりません。" />
+                        </StackPanel>
+                        <StackPanel x:Name="EditArea" Visibility="Collapsed" Spacing="13">
+                            <TextBlock TextWrapping="Wrap" Text="割り当てを編集" Style="{StaticResource Heading}" AutomationProperties.HeadingLevel="Level2" />
+                            <TextBlock TextWrapping="Wrap" x:Name="EditHint" AutomationProperties.AutomationId="EditHint" Text="配列図か一覧からキーを選びます。&#xA;元の配列は保存後も残ります。" />
+                            <StackPanel Spacing="6">
+                                <StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE765;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="1つ目のキー" VerticalAlignment="Center" /></StackPanel>
+                                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                                    <ComboBox x:Name="FirstChoice" AutomationProperties.AutomationId="FirstChoice" AutomationProperties.Name="1つ目のキー" HorizontalAlignment="Stretch" SelectionChanged="EditKeyChanged" />
+                                    <Button x:Name="PickKey" AutomationProperties.AutomationId="PickKey" AutomationProperties.Name="キーを押す" Click="PickKey_Click" Grid.Column="1" PreviewKeyDown="PickKeyDown" LostFocus="PickKeyLostFocus"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE765;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="キーを押す" VerticalAlignment="Center" /></StackPanel></Button>
+                                </Grid>
+                            </StackPanel>
+                            <ComboBox x:Name="EditKind" Header="入力方法" AutomationProperties.AutomationId="EditKind" AutomationProperties.Name="入力方法" HorizontalAlignment="Stretch" SelectionChanged="EditKeyChanged" />
+                            <StackPanel x:Name="SecondField" Spacing="6">
+                                <StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE710;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="2つ目のキー" VerticalAlignment="Center" /></StackPanel>
+                                <ComboBox x:Name="OtherChoice" AutomationProperties.AutomationId="OtherChoice" AutomationProperties.Name="2つ目のキー" HorizontalAlignment="Stretch" SelectionChanged="EditKeyChanged" />
+                            </StackPanel>
+                            <ComboBox x:Name="ThirdChoice" Header="3つ目のキー" AutomationProperties.AutomationId="ThirdChoice" AutomationProperties.Name="3つ目のキー" HorizontalAlignment="Stretch" SelectionChanged="EditKeyChanged" Visibility="Collapsed" />
+                            <StackPanel Spacing="6">
+                                <StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE70F;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="入力する文字" VerticalAlignment="Center" /></StackPanel>
+                                <TextBox x:Name="Output" AutomationProperties.AutomationId="Output" AutomationProperties.Name="入力する文字" HorizontalAlignment="Stretch" MaxLength="12" />
+                                <TextBlock TextWrapping="Wrap" x:Name="EditError" AutomationProperties.AutomationId="EditError" Visibility="Collapsed" AutomationProperties.LiveSetting="Polite" />
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <Button x:Name="AssignOutput" AutomationProperties.AutomationId="SetBinding" AutomationProperties.Name="割り当てる" Click="SetBinding_Click" Style="{StaticResource Solid}"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE73E;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="割り当てる" VerticalAlignment="Center" /></StackPanel></Button>
+                                <Button x:Name="Swap" AutomationProperties.AutomationId="Swap" AutomationProperties.Name="単打を入れ替え" Click="Swap_Click"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE8AB;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="単打を入れ替え" VerticalAlignment="Center" /></StackPanel></Button>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <Button x:Name="Undo" AutomationProperties.AutomationId="Undo" AutomationProperties.Name="取り消す" Click="Undo_Click"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE7A7;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="取り消す" VerticalAlignment="Center" /></StackPanel></Button>
+                                <Button x:Name="Redo" AutomationProperties.AutomationId="Redo" AutomationProperties.Name="やり直す" Click="Redo_Click"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE7A6;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="やり直す" VerticalAlignment="Center" /></StackPanel></Button>
+                                <Button x:Name="RemoveBinding" AutomationProperties.AutomationId="RemoveBinding" AutomationProperties.Name="解除" Click="RemoveBinding_Click"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE738;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="解除" VerticalAlignment="Center" /></StackPanel></Button>
+                            </StackPanel>
+                            <TextBlock TextWrapping="Wrap" x:Name="EditSummary" AutomationProperties.AutomationId="EditSummary" AutomationProperties.LiveSetting="Polite" />
+                            <TextBlock TextWrapping="Wrap" x:Name="Impact" AutomationProperties.AutomationId="Impact" />
+                        </StackPanel>
+                        <Button x:Name="SaveCopy" AutomationProperties.AutomationId="SaveCopy" AutomationProperties.Name="複製して保存" Click="SaveCopy_Click" HorizontalAlignment="Stretch"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE792;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="複製して保存" VerticalAlignment="Center" /></StackPanel></Button>
+                    </StackPanel>
+                </Grid>
+                <Grid x:Name="TrialArea" Visibility="Collapsed" ColumnDefinitions="*,*" RowDefinitions="Auto,Auto" ColumnSpacing="40" RowSpacing="24">
+                    <StackPanel x:Name="TrialForm" Spacing="16">
+                        <TextBlock TextWrapping="Wrap" Text="アプリで試す" Style="{StaticResource Heading}" AutomationProperties.HeadingLevel="Level2" />
+                        <TextBlock TextWrapping="Wrap" x:Name="TrialHint" AutomationProperties.AutomationId="TrialHint" />
+                        <StackPanel Spacing="6">
+                            <StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE8A7;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="適用先" VerticalAlignment="Center" /></StackPanel>
+                            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                                <ComboBox x:Name="Targets" AutomationProperties.AutomationId="Targets" AutomationProperties.Name="適用先" HorizontalAlignment="Stretch" PlaceholderText="起動中のアプリを選択" SelectionChanged="TargetChanged" />
+                                <Button x:Name="RefreshTargets" AutomationProperties.AutomationId="RefreshTargets" AutomationProperties.Name="更新" Click="RefreshTargets_Click" Grid.Column="1"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE72C;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="更新" VerticalAlignment="Center" /></StackPanel></Button>
+                            </Grid>
+                            <TextBlock TextWrapping="Wrap" x:Name="TargetPath" AutomationProperties.AutomationId="TargetPath" FontSize="13" IsTextSelectionEnabled="True" />
+                        </StackPanel>
+                        <StackPanel Spacing="6">
+                            <StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE916;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="試用時間（秒）" VerticalAlignment="Center" /></StackPanel>
+                            <NumberBox x:Name="Duration" AutomationProperties.AutomationId="Duration" AutomationProperties.Name="試用時間（秒）" HorizontalAlignment="Stretch" Minimum="60" Maximum="600" SmallChange="30" LargeChange="60" Value="60" ValidationMode="Disabled" SpinButtonPlacementMode="Inline" ValueChanged="DurationChanged" />
+                        </StackPanel>
+                        <TextBlock TextWrapping="Wrap" x:Name="TrialError" AutomationProperties.AutomationId="TrialError" AutomationProperties.LiveSetting="Polite" />
+                        <Button x:Name="BeginTrial" AutomationProperties.AutomationId="BeginTrial" AutomationProperties.Name="試用を始める" Click="BeginTrial_Click" Style="{StaticResource Solid}" IsEnabled="False" HorizontalAlignment="Stretch"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE768;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="試用を始める" VerticalAlignment="Center" /></StackPanel></Button>
+                        <Button x:Name="Resume" AutomationProperties.AutomationId="Resume" AutomationProperties.Name="採用した配列を再開" Click="Resume_Click" Visibility="Collapsed" HorizontalAlignment="Stretch"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE72C;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="採用した配列を再開" VerticalAlignment="Center" /></StackPanel></Button>
+                    </StackPanel>
+                    <StackPanel x:Name="TrialInfo" Grid.Column="1" Spacing="14">
+                        <TextBlock TextWrapping="Wrap" x:Name="TrialStatus" AutomationProperties.AutomationId="TrialStatus" Text="停止中" Style="{StaticResource Heading}" AutomationProperties.HeadingLevel="Level2" />
+                        <TextBlock TextWrapping="Wrap" x:Name="ActiveName" AutomationProperties.AutomationId="ActiveName" />
+                        <StackPanel x:Name="TrialTools" Orientation="Horizontal" Spacing="10" Visibility="Collapsed">
+                            <Button x:Name="Adopt" AutomationProperties.AutomationId="Adopt" AutomationProperties.Name="採用する" Click="Adopt_Click" Style="{StaticResource Solid}"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE73E;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="採用する" VerticalAlignment="Center" /></StackPanel></Button>
+                            <Button x:Name="Restore" AutomationProperties.AutomationId="Restore" AutomationProperties.Name="元に戻す" Click="Restore_Click"><StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE7A7;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="元に戻す" VerticalAlignment="Center" /></StackPanel></Button>
+                        </StackPanel>
+                        <Border BorderThickness="1" BorderBrush="{ThemeResource Ink}" CornerRadius="8" Padding="16">
+                            <StackPanel Spacing="10">
+                                <StackPanel Orientation="Horizontal" Spacing="8"><FontIcon Glyph="&#xE71A;" FontSize="16" AutomationProperties.AccessibilityView="Raw" /><TextBlock TextWrapping="Wrap" Text="緊急停止" VerticalAlignment="Center" /></StackPanel>
+                                <TextBlock TextWrapping="Wrap" Text="Ctrl + Alt + F10" FontSize="23" FontWeight="SemiBold" />
+                                <TextBlock TextWrapping="Wrap" Text="タイトルバーの停止ボタンでも、すべての配列変更を止められます。" />
+                            </StackPanel>
+                        </Border>
+                        <TextBlock TextWrapping="Wrap" Text="指定したアプリではパスワード欄でも配列が変わる場合があります。" />
+                        <TextBlock TextWrapping="Wrap" Text="採用せずに試用を終えると開始前の配列に戻ります。" />
+                        <TextBlock TextWrapping="Wrap" Text="入力済みの文字は残ります。" />
+                    </StackPanel>
+                </Grid>
+            </StackPanel>
+        </ScrollViewer>
+        <Grid x:Name="PickerArea" Grid.Row="2" Visibility="Collapsed" Padding="30,16,30,24" RowSpacing="16" RowDefinitions="Auto,Auto,*,Auto" KeyDown="PickerKeyDown">
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                <TextBlock x:Name="PickerTitle" TextWrapping="Wrap" Text="キー配列を選ぶ" Style="{StaticResource Heading}" AutomationProperties.HeadingLevel="Level1" VerticalAlignment="Center" />
+                <TextBlock x:Name="ResultCount" Grid.Column="1" TextWrapping="Wrap" VerticalAlignment="Center" AutomationProperties.LiveSetting="Polite" />
+            </Grid>
+            <Grid x:Name="SearchTools" Grid.Row="1" ColumnDefinitions="*,220" RowDefinitions="Auto,Auto" ColumnSpacing="16" RowSpacing="0">
+                <TextBox x:Name="Query" AutomationProperties.AutomationId="CatalogSearch" AutomationProperties.Name="配列を検索" MaxLength="120" MinHeight="40" TextChanged="SearchChanged" PreviewKeyDown="SearchKeyDown" />
+                <ComboBox x:Name="Filter" AutomationProperties.AutomationId="CatalogFilter" AutomationProperties.Name="種類を絞り込む" Grid.Column="1" MinHeight="40" HorizontalAlignment="Stretch" SelectionChanged="FilterChanged" />
+            </Grid>
+            <Grid x:Name="PickerContent" Grid.Row="2" RowDefinitions="*,0" ColumnDefinitions="340,*" ColumnSpacing="24">
+                <Grid x:Name="ListArea">
+                    <ListView x:Name="Results" AutomationProperties.AutomationId="CatalogList" AutomationProperties.Name="検索結果" SelectionMode="Single"
+                        SelectionChanged="ResultChanged" DoubleTapped="ResultDoubleTapped" KeyDown="ResultKeyDown" HorizontalContentAlignment="Stretch">
+                        <ListView.ItemTemplate>
+                            <DataTemplate>
+                                <Grid ColumnDefinitions="Auto,*" ColumnSpacing="8" Margin="4,9">
+                                    <FontIcon Glyph="&#xE765;" FontSize="16" AutomationProperties.AccessibilityView="Raw" />
+                                    <TextBlock Grid.Column="1" TextWrapping="Wrap" Text="{Binding}" VerticalAlignment="Center" />
+                                </Grid>
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+                    <TextBlock x:Name="NoResults" TextWrapping="Wrap" Text="候補がありません。検索語や種類を変えてください。" Visibility="Collapsed" Margin="8,12" />
+                </Grid>
+                <ScrollViewer x:Name="ShapeForm" Visibility="Collapsed" VerticalScrollBarVisibility="Auto" HorizontalScrollMode="Disabled">
+                    <StackPanel Padding="0,0,14,8" Spacing="12">
+                        <TextBox x:Name="ShapeName" Header="保存する名前" MaxLength="64" AutomationProperties.AutomationId="ShapeName" AutomationProperties.Name="保存する名前" />
+                        <ComboBox x:Name="ShapeStandard" Header="キーの規格" AutomationProperties.AutomationId="ShapeStandard" AutomationProperties.Name="キーの規格" HorizontalAlignment="Stretch" SelectionChanged="ShapeStandardChanged" />
+                        <ComboBox x:Name="PositionList" Header="編集するキー" AutomationProperties.AutomationId="PositionList" AutomationProperties.Name="編集するキー" HorizontalAlignment="Stretch" SelectionChanged="PositionChanged" />
+                        <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                            <ComboBox x:Name="ShapeCode" Header="入力キー" AutomationProperties.AutomationId="ShapeCode" AutomationProperties.Name="入力キー" HorizontalAlignment="Stretch" SelectionChanged="ShapeCodeChanged" />
+                            <TextBox x:Name="ShapeLegend" Grid.Column="1" Header="刻印" AutomationProperties.AutomationId="ShapeLegend" AutomationProperties.Name="刻印" MaxLength="16" MinWidth="0" />
+                        </Grid>
+                        <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto,Auto" RowSpacing="10" ColumnSpacing="10">
+                            <NumberBox x:Name="ShapeX" Header="横位置" AutomationProperties.AutomationId="ShapeX" AutomationProperties.Name="横位置" SmallChange="0.25" SpinButtonPlacementMode="Compact" ValidationMode="InvalidInputOverwritten" MinWidth="0" HorizontalAlignment="Stretch" />
+                            <NumberBox x:Name="ShapeY" Grid.Column="1" Header="縦位置" AutomationProperties.AutomationId="ShapeY" AutomationProperties.Name="縦位置" SmallChange="0.25" SpinButtonPlacementMode="Compact" ValidationMode="InvalidInputOverwritten" MinWidth="0" HorizontalAlignment="Stretch" />
+                            <NumberBox x:Name="ShapeWidth" Grid.Row="1" Header="幅" AutomationProperties.AutomationId="ShapeWidth" AutomationProperties.Name="幅" SmallChange="0.25" SpinButtonPlacementMode="Compact" ValidationMode="InvalidInputOverwritten" MinWidth="0" HorizontalAlignment="Stretch" />
+                            <NumberBox x:Name="ShapeHeight" Grid.Row="1" Grid.Column="1" Header="高さ" AutomationProperties.AutomationId="ShapeHeight" AutomationProperties.Name="高さ" SmallChange="0.25" SpinButtonPlacementMode="Compact" ValidationMode="InvalidInputOverwritten" MinWidth="0" HorizontalAlignment="Stretch" />
+                            <NumberBox x:Name="ShapeRotation" Grid.Row="2" Header="回転角（度）" AutomationProperties.AutomationId="ShapeRotation" AutomationProperties.Name="回転角（度）" SmallChange="5" SpinButtonPlacementMode="Compact" ValidationMode="InvalidInputOverwritten" MinWidth="0" HorizontalAlignment="Stretch" />
+                            <Button x:Name="ApplyPosition" AutomationProperties.AutomationId="ApplyPosition" AutomationProperties.Name="図に反映" Click="ApplyPosition_Click" Grid.Row="2" Grid.Column="1" VerticalAlignment="Bottom" HorizontalAlignment="Stretch">
+                                <StackPanel Orientation="Horizontal" Spacing="6">
+                                    <FontIcon Glyph="&#xE73E;" FontSize="16" AutomationProperties.AccessibilityView="Raw" />
+                                    <TextBlock TextWrapping="Wrap" Text="図に反映" />
+                                </StackPanel>
+                            </Button>
+                        </Grid>
+                        <TextBlock x:Name="ShapeError" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" Visibility="Collapsed" />
+                        <Grid ColumnDefinitions="*,*" ColumnSpacing="8">
+                            <Button x:Name="AddPosition" AutomationProperties.AutomationId="AddPosition" AutomationProperties.Name="キーを追加" Click="AddPosition_Click" HorizontalAlignment="Stretch">
+                                <StackPanel Orientation="Horizontal" Spacing="6">
+                                    <FontIcon Glyph="&#xE710;" FontSize="16" AutomationProperties.AccessibilityView="Raw" />
+                                    <TextBlock TextWrapping="Wrap" Text="キーを追加" />
+                                </StackPanel>
+                            </Button>
+                            <Button x:Name="RemovePosition" AutomationProperties.AutomationId="RemovePosition" AutomationProperties.Name="キーを外す" Click="RemovePosition_Click" Grid.Column="1" HorizontalAlignment="Stretch">
+                                <StackPanel Orientation="Horizontal" Spacing="6">
+                                    <FontIcon Glyph="&#xE738;" FontSize="16" AutomationProperties.AccessibilityView="Raw" />
+                                    <TextBlock TextWrapping="Wrap" Text="キーを外す" />
+                                </StackPanel>
+                            </Button>
+                        </Grid>
+                    </StackPanel>
+                </ScrollViewer>
+                <ScrollViewer x:Name="PreviewPanel" Grid.Column="1" VerticalScrollBarVisibility="Auto" HorizontalScrollMode="Disabled">
+                    <StackPanel x:Name="PreviewArea" Spacing="14" Padding="2,0,12,8">
+                        <TextBlock x:Name="ShapeStatus" TextWrapping="Wrap" Visibility="Collapsed" FontWeight="SemiBold" AutomationProperties.LiveSetting="Polite" />
+                        <TextBlock x:Name="PreviewName" TextWrapping="Wrap" FontSize="24" FontWeight="SemiBold" AutomationProperties.HeadingLevel="Level2" />
+                        <TextBlock x:Name="PreviewSummary" TextWrapping="Wrap" />
+                        <ComboBox x:Name="PreviewLayer" AutomationProperties.AutomationId="PreviewLayer" AutomationProperties.Name="プレビューの入力方法" HorizontalAlignment="Left" MinWidth="160" SelectionChanged="PreviewLayerChanged" />
+                        <ToggleButton x:Name="ShowChanges" AutomationProperties.AutomationId="ShowChanges" AutomationProperties.Name="使用中の配列と比較" Click="Compare_Click" MinHeight="40" HorizontalAlignment="Left">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <FontIcon Glyph="&#xE8AB;" FontSize="16" AutomationProperties.AccessibilityView="Raw" />
+                                <TextBlock TextWrapping="Wrap" Text="使用中の配列と比較" />
+                            </StackPanel>
+                        </ToggleButton>
+                        <TextBlock x:Name="ChangeSummary" Visibility="Collapsed" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" IsTextSelectionEnabled="True" />
+                        <Viewbox Stretch="Uniform" StretchDirection="DownOnly" HorizontalAlignment="Stretch" MaxHeight="350">
+                            <Canvas x:Name="PreviewKeys" AutomationProperties.AutomationId="CatalogPreview" AutomationProperties.Name="選択中の配列図" />
+                        </Viewbox>
+                        <TextBlock x:Name="PreviewNote" TextWrapping="Wrap" IsTextSelectionEnabled="True" />
+                        <TextBlock x:Name="PreviewSource" TextWrapping="Wrap" FontSize="13" IsTextSelectionEnabled="True" />
+                        <Button x:Name="ExportKeyboard" AutomationProperties.AutomationId="ExportKeyboard" AutomationProperties.Name="物理配列を書き出す" Click="ExportKeyboard_Click">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <FontIcon Glyph="&#xE898;" FontSize="16" AutomationProperties.AccessibilityView="Raw" />
+                                <TextBlock TextWrapping="Wrap" Text="物理配列を書き出す" />
+                            </StackPanel>
+                        </Button>
+                        <Button x:Name="Favorite" AutomationProperties.AutomationId="Favorite" AutomationProperties.Name="お気に入りに追加" Click="Favorite_Click">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <FontIcon x:Name="FavoriteSymbol" Glyph="&#xE734;" FontSize="16" AutomationProperties.AccessibilityView="Raw" />
+                                <TextBlock x:Name="FavoriteCaption" TextWrapping="Wrap" Text="お気に入りに追加" />
+                            </StackPanel>
+                        </Button>
+                    </StackPanel>
+                </ScrollViewer>
+            </Grid>
+            <Grid x:Name="PickerActions" Grid.Row="3" ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto">
+                <Button x:Name="NewRows" AutomationProperties.AutomationId="NewRows" AutomationProperties.Name="3行から作る" Click="NewRows_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <FontIcon Glyph="&#xE710;" FontSize="16" AutomationProperties.AccessibilityView="Raw" />
+                        <TextBlock TextWrapping="Wrap" Text="3行から作る" />
+                    </StackPanel>
+                </Button>
+                <Button x:Name="EditShape" AutomationProperties.AutomationId="EditShape" AutomationProperties.Name="複製して編集" Click="EditShape_Click">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE8C8;" FontSize="16" AutomationProperties.AccessibilityView="Raw" />
+                        <TextBlock TextWrapping="Wrap" Text="複製して編集" />
+                    </StackPanel>
+                </Button>
+                <Button x:Name="UndoPosition" AutomationProperties.AutomationId="UndoPosition" AutomationProperties.Name="取り消す" Click="UndoPosition_Click" Visibility="Collapsed">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <FontIcon Glyph="&#xE7A7;" FontSize="16" AutomationProperties.AccessibilityView="Raw" />
+                        <TextBlock TextWrapping="Wrap" Text="取り消す" />
+                    </StackPanel>
+                </Button>
+                <StackPanel x:Name="SelectionActions" Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right" Spacing="12">
+                    <Button x:Name="DismissCatalog" AutomationProperties.AutomationId="DismissCatalog" AutomationProperties.Name="キャンセル" Click="DismissCatalog_Click">
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <FontIcon Glyph="&#xE711;" FontSize="16" AutomationProperties.AccessibilityView="Raw" />
+                            <TextBlock TextWrapping="Wrap" Text="キャンセル" />
+                        </StackPanel>
+                    </Button>
+                    <Button x:Name="UseSelection" AutomationProperties.AutomationId="UseSelection" AutomationProperties.Name="選択する" Click="UseSelection_Click" Style="{StaticResource Solid}">
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <FontIcon Glyph="&#xE73E;" FontSize="16" AutomationProperties.AccessibilityView="Raw" />
+                            <TextBlock x:Name="UseCaption" TextWrapping="Wrap" Text="選択する" />
+                        </StackPanel>
+                    </Button>
+                </StackPanel>
+            </Grid>
+        </Grid>
+    </Grid>
+</Page>

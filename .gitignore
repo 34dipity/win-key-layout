@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+**/TestResults/
+.vs/
+*.user
+*.pfx
+*.msix*
+artifacts/
+**/AppPackages/
+**/BundleArtifacts/
+src/KeyLayoutStudio/Assets/LockScreenLogo.*
+src/KeyLayoutStudio/Assets/*_altform-lightunplated.png

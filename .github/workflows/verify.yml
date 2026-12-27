@@ -1,0 +1,30 @@
+---
+name: Verify
+
+'on':
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  windows:
+    name: Build and test for Windows x64
+    runs-on: windows-2025
+    timeout-minutes: 15
+    env:
+      MISE_ACTIVATE_AGGRESSIVE: '1'
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+      - uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28  # v5
+        with:
+          version: 2026.12.7
+          cache: false
+      - run: mise x -- just verify

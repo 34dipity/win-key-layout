@@ -11,6 +11,10 @@ Tests use synthetic event sequences and an in-memory input destination.
 The Windows packet tests inspect the data before the transport layer.
 No desktop session, keyboard hook, or IME is necessary for the default checks.
 
+The [issue form check](../tools/Check-IssueForms.ps1) reads both [GitHub forms](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-githubs-form-schema) with [yq](https://mikefarah.gitbook.io/yq/usage/convert).
+It checks for [visible labels](https://www.w3.org/WAI/tutorials/forms/labels/), required fields, and a link to private reporting before the first field.
+It also rejects invalid copies in memory without opening an issue.
+
 ## Read the results
 
 The timing tests cover 0, 59, 60, and 61 ms between events.

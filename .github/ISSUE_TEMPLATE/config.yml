@@ -1,0 +1,6 @@
+---
+blank_issues_enabled: true
+contact_links:
+  - name: Report a vulnerability privately
+    url: https://github.com/34dipity/win-key-layout/security/advisories/new
+    about: Tell the maintainers about a security issue in private.

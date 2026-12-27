@@ -1,0 +1,48 @@
+---
+name: Report a bug
+description: Show how to reproduce a problem in Key Layout Studio.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Anyone can read a public issue.
+        Use fictional text.
+        Omit local paths, settings files, and input logs.
+        [Report security issues privately][1].
+
+        [1]: https://github.com/34dipity/win-key-layout/security/advisories/new
+  - type: textarea
+    id: setup
+    attributes:
+      label: Test setup
+      description: |
+        Include the Windows version and Studio commit if known.
+        For typing issues, name the keyboard, layout, and input method.
+      placeholder: Windows 11 25H2, Corne, Colemak-DH, direct input
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: |
+        Use a short example in practice or a disposable document.
+        Include the timing and release order for chords.
+      placeholder: Open practice and press E once.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: Describe the output or behavior you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Describe what happened with the same test input.
+    validations:
+      required: true

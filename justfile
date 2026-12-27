@@ -18,7 +18,10 @@ format-check:
 secrets:
     gitleaks dir . --redact --no-banner
 
-verify: test format-check secrets
+issue-forms:
+    ./tools/Check-IssueForms.ps1
+
+verify: issue-forms test format-check secrets
 
 mutate-input:
     dotnet restore tools/KeyLayout.Mutations/KeyLayout.Mutations.csproj --locked-mode

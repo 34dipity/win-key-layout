@@ -1,4 +1,4 @@
 [tools]
-dotnet = "10.0.404"
-just = "1.59.0"
+dotnet = "10.0.405"
+just = "1.60.0"
 gitleaks = "8.30.1"

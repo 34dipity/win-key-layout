@@ -28,7 +28,7 @@ body:
       label: Steps to reproduce
       description: |
         Use a short example in practice or a disposable document.
-        For chords, include the timing and release order.
+        Include the timing and release order for chords.
       placeholder: Open practice and press E once.
     validations:
       required: true

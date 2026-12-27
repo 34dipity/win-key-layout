@@ -1,7 +1,7 @@
 name = "Keyboard layout editor for Windows"
 summary = "Combine physical keyboards and character layouts, practice Japanese input, and try layouts in one Windows app at a time"
 license = "MIT OR Apache-2.0"
-copyright = "Key Layout Studio contributors"
+copyright = "Yasunobu"
 install = """
 mise trust
 mise install dotnet just gitleaks
